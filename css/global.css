@@ -582,10 +582,10 @@ span:has(img.profile-icon) {
   }
 
   /* To compensate for the banner taking up
-  more height, the <main> content gets pushed
+  more height, the content gets pushed
   further down the screen */
-  main {
-    margin-top: 10.5em;
+  .page {
+    margin-top: 10em;
   }
 
   /* The footer navigation is now 1 column */
