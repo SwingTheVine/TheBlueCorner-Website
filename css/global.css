@@ -288,7 +288,6 @@ ol {
 
 /* Main body formatting */
 main {
-  margin-top: 6.25em;
   padding-top: 1em;
 }
 
@@ -296,8 +295,9 @@ main {
 main,
 footer {
   background-color: white;
-  min-width: 100%;
+  width: 100%;
   max-width: 76ch;
+  margin: 0 auto;
   box-sizing: border-box;
   padding: 1em 2em 3.125em;
 }
@@ -314,8 +314,10 @@ footer {
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: fit-content;
-  justify-self: center;
+  width: 100%;
+  max-width: 76ch;
+  margin: 0 auto;
+  margin-top: 8em;
 }
 
 /* Footer icon images*/
@@ -444,6 +446,7 @@ footer a:hover .footer-icon, footer a:focus .footer-icon,
 .profile-icon {
   border-radius: 50%;
   height: 1em;
+  margin-right: 0.30em;
 }
 
 /* All <span> parents that have an <img> child with the "profile-icon" class */
@@ -579,10 +582,10 @@ span:has(img.profile-icon) {
   }
 
   /* To compensate for the banner taking up
-  more height, the <main> content gets pushed
+  more height, the content gets pushed
   further down the screen */
-  main {
-    margin-top: 9em;
+  .page {
+    margin-top: 10em;
   }
 
   /* The footer navigation is now 1 column */
